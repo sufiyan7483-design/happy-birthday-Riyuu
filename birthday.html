@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday My Love ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Inter', sans-serif;
+      color: #fff;
+      background: url("us.jpg") no-repeat center center / cover;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      backdrop-filter: blur(6px);
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 6vh auto;
+      padding: 30px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5vw, 46px);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 30px;
+      padding: 14px 26px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(135deg, #ff8a00, #ff3d81);
+      box-shadow: 0 12px 25px rgba(255,61,129,0.4);
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .message {
+      display: none;
+      margin-top: 25px;
+      line-height: 1.8;
+      white-space: pre-line;
+      background: rgba(0,0,0,0.35);
+      padding: 24px;
+      border-radius: 16px;
+      animation: slideUp 0.5s ease;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      opacity: 0.7;
+      font-size: 13px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hidden Spotify Player (Auto-Play) -->
+  <iframe
+    id="spotifyPlayer"
+    src="https://open.spotify.com/embed/track/6WlARP6h4CDVOcY386wW0W?utm_source=generator&autoplay=1"
+    width="0"
+    height="0"
+    frameborder="0"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy"
+    style="display:none;">
+  </iframe>
+
+  <div class="container">
+    <h1>Happy Birthday, My Love 🎂</h1>
+    <p class="subtitle">A little surprise made just for you ❤️</p>
+
+    <button class="btn" onclick="toggleMessage()">
+      Open Your Birthday Note 💌
+    </button>
+
+    <div class="message" id="loveMessage">
+Today is the day the world got you, but the day I got you is the greatest gift of my life.
+Since you came into my world, everything has become a little more beautiful and a lot more meaningful.
+Whether I’m smiling, crying, or sitting quietly, you are my comfort and my strength in every moment.
+
+Your smile is my favorite place to be.
+Your words give me confidence, your presence gives me peace,
+and your hand in mine makes me feel safe.
+You are the one person who lets me be completely myself without fear.
+Thank you for standing by me on my best days and my worst ones alike.
+
+As you step into this new year of your life,
+I wish for all your dreams to come true.
+May happiness, good health, success, and peace always find their way to you.
+Every future I imagine has you in it,
+and that’s what makes it so beautiful.
+
+No matter how many words I use,
+they’ll never fully express how much I love you.
+Not just today, but every day, I choose you—again and again.
+
+I love you, always. ❤️
+    </div>
+
+    <footer>
+      Made with endless love ❤️
+    </footer>
+  </div>
+
+  <script>
+    function toggleMessage() {
+      const msg = document.getElementById("loveMessage");
+      msg.style.display = msg.style.display === "block" ? "none" : "block";
+    }
+
+    // Retry Spotify autoplay on first interaction (browser rule)
+    document.addEventListener("click", () => {
+      const iframe = document.getElementById("spotifyPlayer");
+      iframe.src = iframe.src;
+    }, { once: true });
+  </script>
+
+</body>
+</html>
